@@ -1,0 +1,6 @@
+{
+  "name": "TechPOS PC & Laptop",
+  "description": "Phần mềm quản lý bán hàng chuyên sâu cho ngành PC & Laptop (kiểu Sapo / KiotViet) tích hợp AI Build PC kiểm tra tương thích phần cứng, đồng bộ Google Sheets đa thiết bị và cài đặt trên máy tính/Android.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
